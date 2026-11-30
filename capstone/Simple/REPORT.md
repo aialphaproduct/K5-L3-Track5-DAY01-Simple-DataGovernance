@@ -1,10 +1,10 @@
-# Báo cáo nhóm · Mổ xẻ một sự cố
+# Báo cáo nhóm – Mổ xẻ một sự cố
 
 Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** Simple (lớp E305)
-- **Thành viên:** …
-- **Ca được giao:** Ca 2 · London Whale (JPMorgan Chase, 2012)
+- **Thành viên:** Nguyễn Trường Thành (2A202603512), Lưu Thanh Mỹ (2A202603532)
+- **Ca được giao:** Ca 2 – London Whale (JPMorgan Chase, 2012)
 
 > [!TIP]
 > **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
@@ -13,9 +13,9 @@ Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong h
 
 Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? .
+- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. .
+- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. .
 
 ## Dòng thời gian
 
@@ -38,7 +38,7 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 **Thời gian phát hiện:** từ 27/01/2012 (mô hình lỗi có hiệu lực) đến 18/04/2012 (lần đầu phát hiện lỗi dữ liệu) là 82 ngày, khoảng 12 tuần. Tính đến khi xử lý (10/05/2012) là 104 ngày, khoảng 15 tuần.
 
-## Phần A · Phiếu mổ xẻ
+## Phần A – Phiếu mổ xẻ
 
 | # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng) |
 |---|---|---|---|
@@ -50,50 +50,50 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 | 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | **Kiểu 2 · Chính sách không ai thực thi.** MRG phê duyệt mô hình kèm điều kiện phải khắc phục (có kế hoạch và ngày hoàn thành), nhưng phía CIO không đặt ngày cũng không sửa trước khi đưa vào dùng, và MRG cùng các bên khác không theo dõi xem mô hình đã được sửa chưa. Quy tắc có trên giấy nhưng không ai buộc làm theo.<br>**Đã loại:** kiểu 1 (có người quyết: MRG thẩm định và nhiều người quyết định áp dụng); kiểu 4 (mô hình mới có mục đích rõ và được mong đợi, không phải vì không chứng minh được giá trị).<br>**Dấu hiệu đo được:** VaR theo mô hình mới thấp hơn mô hình cũ từ 30% đến 50% liên tục suốt 4 tháng (27/01 đến 05/2012). Theo thông lệ, mô hình mới phải chạy song song với mô hình cũ vài tháng để so sánh; nếu quy tắc này được thực thi, độ lệch này đã hiện ra ngay. | Báo cáo PSI 2013: (1) mọi mô hình VaR "were supposed to be reviewed and approved by its internal Model Review Group" (tr. 179). (2) Kế hoạch khắc phục yêu cầu tự động hóa, nhưng "No dates were set for completing the action plans" và chúng "were, in fact, never completed" (tr. 179); "neither the Model Review Group nor CIO Risk followed up" (tr. 184). (3) OCC: các mô hình VaR "were not properly reviewed internally" (tr. 180). (4) Thông lệ: "normally, a new model is run concurrently with an existing model for several months"; ngân hàng "not proud" về việc kiểm thử không đầy đủ (tr. 179–180). (5) "the VaR remained between 30 and 50% lower than it would have been under the prior model" cho tới khi bỏ mô hình vào 05/2012 (tr. 181–182). |
 | 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | **Trực tiếp:** lỗ giao dịch ít nhất 6,2 tỷ USD trong năm 2012 (khoảng 45% lợi nhuận trước thuế của ngân hàng tính đến tháng 9), có thể lỗ thêm khoảng 1 tỷ USD. Khoảng ước tính: **6,2 đến khoảng 7,2 tỷ USD**, giả định khoản 1 tỷ USD "có thể lỗ thêm" thực sự xảy ra. Khoản 660 triệu USD khai báo lại đã nằm trong con số 6,2 tỷ, không cộng thêm.<br>**Làm lại:** xây lại mô hình VaR của CIO (bỏ mô hình mới ngày 10/05/2012, quay về mô hình cũ, rồi sửa mô hình lần thứ ba khoảng 4 tháng sau); khai báo lại báo cáo tài chính quý 1/2012 ngày 13/07/2012. Báo cáo không nêu chi phí: **không có số liệu**.<br>**Cơ hội bị lỡ:** danh mục SCP được lập ra để làm "bảo hiểm" (phòng hộ) cho rủi ro tín dụng của ngân hàng, nhưng lại trở thành nguồn gây lỗ; danh mục này lỗ hơn 3 lần tổng doanh thu nó tạo ra trong 5 năm đầu. Giá trị bảo vệ bị mất không được định lượng: **không có số liệu**. | Báo cáo PSI 2013: (1) "year-to-date losses from the whale trades exceeded $6.2 billion, or approximately 45% of the bank's pre-tax earnings through September, with another $1 billion possible" (tr. 93); bảng lỗ lũy kế cho thấy khoản khai báo lại 660 triệu USD nằm trong tổng 6,2 tỷ (tr. 94). (2) Thu hồi mô hình VaR mới ngày 10/05/2012 (tr. 8, 153); "revised the VaR model used for the CIO for a third time" (tr. 185). (3) Ngày 13/07/2012 ngân hàng "restated its first quarter earnings" (tr. 6, 150). (4) SCP "was intended generally to offset some of the credit risk that JPMorgan faces", là "hedge" chống "tail events" (tr. 42). (5) "the SCP book has lost more than three times the revenues it produced in its first five years combined" (tr. 93). |
 
-## Phần B · Thẻ kiểm soát
+## Phần B – Thẻ kiểm soát
 
 ### Thẻ 1
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | … |
+| Tên kiểm soát | . |
+| Đặt ở đâu | . |
+| Ngưỡng hoặc điều kiện | . |
+| Người ký (một chức danh) | . |
+| Tự động thế nào | . |
+| Bằng chứng để lại | . |
+| Dùng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | . |
 
 ### Thẻ 2
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | . |
+| Đặt ở đâu | . |
+| Ngưỡng hoặc điều kiện | . |
+| Người ký (một chức danh) | . |
+| Tự động thế nào | . |
+| Bằng chứng để lại | . |
+| Dùng làm không | . |
 
 ### Thẻ 3
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | . |
+| Đặt ở đâu | . |
+| Ngưỡng hoặc điều kiện | . |
+| Người ký (một chức danh) | . |
+| Tự động thế nào | . |
+| Bằng chứng để lại | . |
+| Dùng làm không | . |
 
 ## Đề xuất của nhóm
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| . | . | . | . |

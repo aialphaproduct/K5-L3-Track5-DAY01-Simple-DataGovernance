@@ -1,28 +1,28 @@
-# TEAM · Track 5 · Day 01
+# TEAM - Track 5 - Ngay 1
 
-- **Tên nhóm:** Simple
-- **Lớp:** E305
-- **Ca được giao:** Ca 2 · London Whale (JPMorgan Chase, 2012)
+- **Ten nhom:** Simple
+- **Lop:** E305
+- **Ca duoc giao:** Ca 2 - London Whale (JPMorgan Chase, 2012)
 
-## Thành viên và phân công
+## Thanh vien va phan cong
 
-Điền một dòng cho mỗi thành viên. Dùng vai trò đã thống nhất trong [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) và ghi rõ phần việc mỗi người phụ trách.
+Dien mot dong cho moi thanh vien. Dung vai tro da thong nhat trong [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) va ghi ro phan viec moi nguoi phu trach.
 
-| STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
+| STT | Ho va ten | MSSV | Vai tro | Phan viec phu trach |
 |---:|---|---|---|---|
-| 1 | Nguyễn Trường Thành | 2A202603512 | | Mổ xẻ sự cố (Phần A) |
-| 2 | Lưu Thanh Mỹ | 2A202603532 | | Kiểm soát (Phần B) |
+| 1 | Nguyen Truong Thanh | 2A202603512 | Steward du lieu - Nguoi trinh bay | Mo xe su co (Phan A) |
+| 2 | Luu Thanh My | 2A202603532 | Truong nhom - Phu trach rui ro AI | Kiem soat (Phan B) |
 
 ## INDIVIDUAL
 
-Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình. Nêu một việc cụ thể bạn đã làm và một điều bạn học được từ ca của nhóm.
+Moi thanh vien sao chep mau duoi day va dien phan cua minh. Neu mot viec cu the ban da lam va mot dieu ban hoc duoc tu ca cua nhom.
 
 ### NguyenTruongThanh-2A202603512
 
-- **Phần tôi đã đóng góp:**
-- **Điều tôi học được:**
+- **Phan toi da dong gop:**
+- **Dieu toi hoc duoc:**
 
 ### LuuThanhMy-2A202603532
 
-- **Phần tôi đã đóng góp:**
-- **Điều tôi học được:**
+- **Phan toi da dong gop:**
+- **Dieu toi hoc duoc:**
