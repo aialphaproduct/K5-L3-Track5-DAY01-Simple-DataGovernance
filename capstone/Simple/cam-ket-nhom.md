@@ -1,26 +1,26 @@
-# Ban cam ket nhom - Simple (E305)
+# Bản cam kết nhóm – Simple (E305)
 
-> Ca duoc giao: Ca 2 - London Whale (JPMorgan Chase, 2012)
+> Ca được giao: Ca 2 – London Whale (JPMorgan Chase, 2012)
 
-## Thanh vien va vai tro
+## Thành viên và vai trò
 
-| Ho va ten | MSSV | Vai tro |
+| Họ và tên | MSSV | Vai trò |
 |---|---|---|
-| Nguyen Truong Thanh | 2A202603512 | Steward du lieu - Nguoi trinh bay |
-| Luu Thanh My | 2A202603532 | Truong nhom - Phu trach rui ro AI |
+| Nguyễn Trường Thành | 2A202603512 | Steward dữ liệu – Người trình bày |
+| Lưu Thanh Mỹ | 2A202603532 | Trưởng nhóm – Phụ trách rủi ro AI |
 
-## Muc tieu nhom
+## Mục tiêu nhóm
 
-Hoan thanh bai mo xe su co London Whale day du 7 cau Phan A, 3 the kiem soat Phan B, va de xuat kiem soat re nhat ma van chan duoc su co.
+Hoàn thành bài mổ xẻ sự cố London Whale đầy đủ 7 câu Phần A, 3 thẻ kiểm soát Phần B, và đề xuất kiểm soát rẻ nhất mà vẫn chặn được sự cố.
 
-## Cach ra quyet dinh khi bat dong
+## Cách ra quyết định khi bất đồng
 
-Thao luan truoc; neu khong dong y, truong nhom (Luu Thanh My) la nguoi chot.
+Thảo luận trước; nếu không đồng ý, trưởng nhóm (Lưu Thanh Mỹ) là người chốt.
 
-## Lich lam viec
+## Lịch làm việc
 
-Lam viec theo lich lab tren lop; lien he qua kenh nhom.
+Làm việc theo lịch lab trên lớp; liên hệ qua kênh nhóm.
 
-## Noi luu san pham va nguoi giu
+## Nơi lưu sản phẩm và người giữ
 
-Luu tai `capstone/Simple/` tren repo GitHub cua nhom; truong nhom giu quyen merge.
+Lưu tại `capstone/Simple/` trên repo GitHub của nhóm; trưởng nhóm giữ quyền merge.
