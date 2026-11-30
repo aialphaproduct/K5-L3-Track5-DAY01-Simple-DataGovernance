@@ -1,89 +1,89 @@
-# Báo cáo nhóm · Mổ xẻ một sự cố
+# Bao cao nhom - Mo xe mot su co
 
-Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
+Moi ket luan tro toi mot chi tiet co ngay hoac nguon trong ho so. Cham theo [`Rubric.md`](../../Rubric.md).
 
-- **Nhóm:** Simple (lớp E305)
-- **Thành viên:** …
-- **Ca được giao:** Ca 2 · London Whale (JPMorgan Chase, 2012)
+- **Nhom:** Simple (lop E305)
+- **Thanh vien:** Nguyen Truong Thanh (2A202603512), Luu Thanh My (2A202603532)
+- **Ca duoc giao:** Ca 2 - London Whale (JPMorgan Chase, 2012)
 
 > [!TIP]
-> **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
+> **Viet theo loi "khong do loi"** (blameless): tim quyet dinh va quy trinh con thieu, khong tim nguoi de trach. Ghi chuc danh, khong ghi ten nguoi.
 
-## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
+## Tom tat cho lanh dao (viet sau cung, toi da 3 cau)
 
-Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
+Nguoi doc chi doc phan nay van phai biet chuyen gi xay ra va can lam gi. Dua ket luan len dau, chi tiet de o duoi.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Ket luan:** su co xay ra vi quyet dinh nao chua ai ra? .
+- **Con so dang chu y nhat:** thiet hai hoac do tre phat hien, kem khoang uoc doan. .
+- **De nghi:** chuc danh nao phe duyet kiem soat nao, truoc ngay nao. .
 
-## Dòng thời gian
+## Dong thoi gian
 
-Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Khoảng cách giữa "bắt đầu" và "phát hiện" là thời gian phát hiện; ghi rõ nó.
+Tu luc loi bat dau den luc duoc phat hien va xu ly. Khoang cach giua "bat dau" va "phat hien" la thoi gian phat hien; ghi ro no.
 
-| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn (tệp, dòng) |
+| Ngay | Su kien | Ai thay hoac lam (chuc danh) | Nguon (tap, dong) |
 |---|---|---|---|
-| … | Lỗi bắt đầu | … | … |
-| … | … | … | … |
-| … | Được phát hiện | … | … |
-| … | Được xử lý | … | … |
+| . | Loi bat dau | . | . |
+| . | . | . | . |
+| . | Duoc phat hien | . | . |
+| . | Duoc xu ly | . | . |
 
-## Phần A · Phiếu mổ xẻ
+## Phan A - Phieu mo xe
 
-| # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng) |
+| # | Cau hoi | Tra loi | Bang chung (tap, ngay, dong) |
 |---|---|---|---|
-| 1 | Tóm tắt sự cố trong một câu | … | … |
-| 2 | Lỗi gì tồn tại? | … | … |
-| 3 | Ai đã thấy, khi nào? | … | … |
-| 4 | Quyết định nào đã không được ra? | Quyết định lẽ ra phải được đưa ra: **chưa phê duyệt việc đưa mô hình VaR mới vào sử dụng**, vì đã phát hiện các vấn đề về vận hành và toán học; cần có kế hoạch khắc phục chi tiết với ngày hoàn thành cụ thể, và **chỉ đưa mô hình vào sử dụng sau khi các vấn đề này đã được khắc phục xong**. | Báo cáo PSI Thượng viện Mỹ, 15/3/2013 (S. Hrg. 113-96): (1) Nhóm Thẩm định Mô hình (MRG) phát hiện "operational and mathematical problems", yêu cầu kế hoạch khắc phục kèm ngày hoàn thành; không có ngày nào được đặt và kế hoạch không bao giờ hoàn thành (tr. 179). (2) Ngày 30/01/2012 mô hình được phê duyệt và đưa vào dùng ngay, "prior to the specified corrective actions being completed" (tr. 179). (3) Email nội bộ thống nhất "implement the new model even before the MRG review is completed" (tr. 179). (4) OCC sau đó đánh giá các kế hoạch khắc phục là yêu cầu thiết yếu "should have been completed before the model was placed into use" (tr. 179). (5) Phía CIO yêu cầu "keep the pressure" lên bộ phận thẩm định để đẩy nhanh phê duyệt (trang: cần xác nhận, sau tr. 174). |
-| 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | … | … |
-| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … |
-| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | … | … |
+| 1 | Tom tat su co trong mot cau | . | . |
+| 2 | Loi gi ton tai? | . | . |
+| 3 | Ai da thay, khi nao? | . | . |
+| 4 | Quyet dinh nao da khong duoc ra? | Quyet dinh le ra phai duoc dua ra: **chua phe duyet viec dua mo hinh VaR moi vao su dung**, vi da phat hien cac van de ve van hanh va toan hoc; can co ke hoach khac phuc chi tiet voi ngay hoan thanh cu the, va **chi dua mo hinh vao su dung sau khi cac van de nay da duoc khac phuc xong**. | Bao cao PSI Thuong vien My, 15/3/2013 (S. Hrg. 113-96): (1) Nhom Tham dinh Mo hinh (MRG) phat hien "operational and mathematical problems", yeu cau ke hoach khac phuc kem ngay hoan thanh; khong co ngay nao duoc dat va ke hoach khong bao gio hoan thanh (tr. 179). (2) Ngay 30/01/2012 mo hinh duoc phe duyet va dua vao dung ngay, "prior to the specified corrective actions being completed" (tr. 179). (3) Email noi bo thong nhat "implement the new model even before the MRG review is completed" (tr. 179). (4) OCC sau do danh gia cac ke hoach khac phuc la yeu cau thiet yeu "should have been completed before the model was placed into use" (tr. 179). (5) Phia CIO yeu cau "keep the pressure" len bo phan tham dinh de day nhanh phe duyet (trang: can xac nhan, sau tr. 174). |
+| 5 | Vai tro nao le ra phai ra quyet dinh do (owner, steward, custodian, consumer)? Ghi mot chuc danh va ly do | . | . |
+| 6 | Gan voi kieu hong nao trong 5 kieu? Dau hieu nao le ra do duoc tu truoc? | . | . |
+| 7 | Thiet hai theo 3 loai: truc tiep, lam lai, co hoi bo lo (uoc doan ghi khoang va gia dinh) | . | . |
 
-## Phần B · Thẻ kiểm soát
+## Phan B - The kiem soat
 
-### Thẻ 1
+### The 1
 
-| Mục | Nội dung |
+| Muc | Noi dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | … |
+| Ten kiem soat | . |
+| Dat o dau | . |
+| Nguong hoac dieu kien | . |
+| Nguoi ky (mot chuc danh) | . |
+| Tu dong the nao | . |
+| Bang chung de lai | . |
+| Dung lam khong (chi phi x so lan chay so voi xac suat x thiet hai; gia dinh) | . |
 
-### Thẻ 2
+### The 2
 
-| Mục | Nội dung |
+| Muc | Noi dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Ten kiem soat | . |
+| Dat o dau | . |
+| Nguong hoac dieu kien | . |
+| Nguoi ky (mot chuc danh) | . |
+| Tu dong the nao | . |
+| Bang chung de lai | . |
+| Dung lam khong | . |
 
-### Thẻ 3
+### The 3
 
-| Mục | Nội dung |
+| Muc | Noi dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Ten kiem soat | . |
+| Dat o dau | . |
+| Nguong hoac dieu kien | . |
+| Nguoi ky (mot chuc danh) | . |
+| Tu dong the nao | . |
+| Bang chung de lai | . |
+| Dung lam khong | . |
 
-## Đề xuất của nhóm
+## De xuat cua nhom
 
-Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
+Kiem soat nhom de cu la "re nhat ma van chan duoc su co", va ly do (mot doan ngan):
 
-…
+.
 
-| Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
+| Viec can lam | Chu tri (mot chuc danh) | Han | Uu tien (cao, vua, thap) |
 |---|---|---|---|
-| … | … | … | … |
+| . | . | . | . |
