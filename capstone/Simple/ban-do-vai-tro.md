@@ -1,44 +1,44 @@
-# Ban do vai tro - Simple (E305)
+# Bản đồ vai trò – Simple (E305)
 
-> Ca duoc giao: Ca 2 - London Whale (JPMorgan Chase, 2012)
-> Du lieu su dung: Bang doanh thu theo kenh va Bang du lieu chuyen di cua CaseCo (hu cau).
+> Ca được giao: Ca 2 – London Whale (JPMorgan Chase, 2012)
+> Dữ liệu sử dụng: Bảng doanh thu theo kênh và Bảng dữ liệu chuyển di của CaseCo (hư cấu).
 
-## Bang doanh thu theo kenh
+## Bảng doanh thu theo kênh
 
-| Muc | Noi dung |
+| Mục | Nội dung |
 |---|---|
-| Owner (mot chuc danh) | . |
+| Owner (một chức danh) | . |
 | Steward | . |
 | Custodian | . |
 | Consumer | . |
-| Thuat ngu Luat Du lieu tuong ung (chu so huu, chu quan; xem trich luat 60/2024) | . |
-| Vai tro theo Luat 91/2025, neu la du lieu ca nhan | . |
-| Du lieu nay cua ai? | . |
-| Ai duoc dung, vao muc dich gi? | . |
-| The nao la dung? | . |
-| Hong thi ai sua, ai ky? | . |
-| Cau nao nhom chua tra loi duoc? | . |
+| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản; xem trích luật 60/2024) | . |
+| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | . |
+| Dữ liệu này của ai? | . |
+| Ai được dùng, vào mục đích gì? | . |
+| Thế nào là dùng đúng? | . |
+| Hỏng thì ai sửa, ai ký? | . |
+| Câu nào nhóm chưa trả lời được? | . |
 
-## Bang du lieu chuyen di
+## Bảng dữ liệu chuyển di
 
-| Muc | Noi dung |
+| Mục | Nội dung |
 |---|---|
-| Owner (mot chuc danh) | . |
+| Owner (một chức danh) | . |
 | Steward | . |
 | Custodian | . |
 | Consumer | . |
-| Thuat ngu Luat Du lieu tuong ung (chu so huu, chu quan; xem trich luat 60/2024) | . |
-| Vai tro theo Luat 91/2025, neu la du lieu ca nhan | . |
-| Du lieu nay cua ai? | . |
-| Ai duoc dung, vao muc dich gi? | . |
-| The nao la dung? | . |
-| Hong thi ai sua, ai ky? | . |
-| Cau nao nhom chua tra loi duoc? | . |
+| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản; xem trích luật 60/2024) | . |
+| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | . |
+| Dữ liệu này của ai? | . |
+| Ai được dùng, vào mục đích gì? | . |
+| Thế nào là dùng đúng? | . |
+| Hỏng thì ai sửa, ai ký? | . |
+| Câu nào nhóm chưa trả lời được? | . |
 
-## Tu kiem truoc khi nop
+## Tự kiểm trước khi nộp
 
-- [ ] Khong o owner nao ghi ten mot phong ban.
-- [ ] Data Engineering khong la owner cua bang nao.
-- [ ] Bang chuyen di co ghi vai tro theo Luat 91/2025.
-- [ ] Hanh khach (chu the du lieu) khong bi ghi la mot vai tro quan tri.
-- [ ] Dong cuoi co it nhat mot cau: cau chua tra loi duoc la cho can governance.
+- [ ] Không ô owner nào ghi tên một phòng ban.
+- [ ] Data Engineering không là owner của bảng nào.
+- [ ] Bảng chuyển di có ghi vai trò theo Luật 91/2025.
+- [ ] Hành khách (chủ thể dữ liệu) không bị ghi là một vai trò quản trị.
+- [ ] Dòng cuối có ít nhất một câu: câu chưa trả lời được là chỗ cần governance.
