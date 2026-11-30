@@ -1,28 +1,28 @@
-# TEAM - Track 5 - Ngay 1
+# TEAM - Track 5 - Ngày 1
 
-- **Ten nhom:** Simple
-- **Lop:** E305
-- **Ca duoc giao:** Ca 2 - London Whale (JPMorgan Chase, 2012)
+- **Tên nhóm:** Simple
+- **Lớp:** E305
+- **Ca được giao:** Ca 2 - London Whale (JPMorgan Chase, 2012)
 
-## Thanh vien va phan cong
+## Thành viên và phân công
 
-Dien mot dong cho moi thanh vien. Dung vai tro da thong nhat trong [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) va ghi ro phan viec moi nguoi phu trach.
+Điền một dòng cho mỗi thành viên. Dùng vai trò đã thống nhất trong [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) và ghi rõ phần việc mỗi người phụ trách.
 
-| STT | Ho va ten | MSSV | Vai tro | Phan viec phu trach |
+| STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | Nguyen Truong Thanh | 2A202603512 | Steward du lieu - Nguoi trinh bay | Mo xe su co (Phan A) |
-| 2 | Luu Thanh My | 2A202603532 | Truong nhom - Phu trach rui ro AI | Kiem soat (Phan B) |
+| 1 | Nguyễn Trường Thành | 2A202603512 | Steward dữ liệu · Người trình bày | Mổ xẻ sự cố (Phần A) |
+| 2 | Lưu Thanh Mỹ | 2A202603532 | Trưởng nhóm · Phụ trách rủi ro AI | Kiểm soát (Phần B) |
 
 ## INDIVIDUAL
 
-Moi thanh vien sao chep mau duoi day va dien phan cua minh. Neu mot viec cu the ban da lam va mot dieu ban hoc duoc tu ca cua nhom.
+Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình. Nêu một việc cụ thể bạn đã làm và một điều bạn học được từ ca của nhóm.
 
 ### NguyenTruongThanh-2A202603512
 
-- **Phan toi da dong gop:**
-- **Dieu toi hoc duoc:**
+- **Phần tôi đã đóng góp:** Phân tích toàn bộ 7 câu mổ xẻ sự cố London Whale (Phần A) dựa trên báo cáo PSI Thượng viện Mỹ 2013; xác định các quyết định bị thiếu và vai trò chịu trách nhiệm; viết dòng thời gian 12 mốc từ khi mô hình VaR có lỗi đến khi được xử lý.
+- **Điều tôi học được:** Mô hình rủi ro có thể sai ngay cả khi đã được phê duyệt chính thức; điều quan trọng hơn là ai theo dõi điều kiện kèm theo sau khi phê duyệt, và có cơ chế tự động nào buộc tất cả phải thực hiện không.
 
 ### LuuThanhMy-2A202603532
 
-- **Phan toi da dong gop:**
-- **Dieu toi hoc duoc:**
+- **Phần tôi đã đóng góp:** Thiết kế 3 thẻ kiểm soát cho sự cố London Whale (Phần B); lập bản đồ vai trò owner/steward/custodian/consumer cho 2 bảng dữ liệu CaseCo; viết tóm tắt cho lãnh đạo và đề xuất kiểm soát rẻ nhất cho nhóm.
+- **Điều tôi học được:** Một thẻ kiểm soát chỉ có giá trị khi có ngưỡng cụ thể, một người ký duy nhất, cơ chế tự động, và bằng chứng để lại -- nếu thiếu bất kỳ tiêu chí nào thì kiểm soát đó không thể kiểm tra được và dễ bị bỏ qua.
