@@ -35,7 +35,7 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 | 1 | Tóm tắt sự cố trong một câu | … | … |
 | 2 | Lỗi gì tồn tại? | … | … |
 | 3 | Ai đã thấy, khi nào? | … | … |
-| 4 | Quyết định nào đã không được ra? | … | … |
+| 4 | Quyết định nào đã không được ra? | Quyết định lẽ ra phải được đưa ra: **chưa phê duyệt việc đưa mô hình VaR mới vào sử dụng**, vì đã phát hiện các vấn đề về vận hành và toán học; cần có kế hoạch khắc phục chi tiết với ngày hoàn thành cụ thể, và **chỉ đưa mô hình vào sử dụng sau khi các vấn đề này đã được khắc phục xong**. | Báo cáo PSI Thượng viện Mỹ, 15/3/2013 (S. Hrg. 113-96): (1) Nhóm Thẩm định Mô hình (MRG) phát hiện "operational and mathematical problems", yêu cầu kế hoạch khắc phục kèm ngày hoàn thành; không có ngày nào được đặt và kế hoạch không bao giờ hoàn thành (tr. 179). (2) Ngày 30/01/2012 mô hình được phê duyệt và đưa vào dùng ngay, "prior to the specified corrective actions being completed" (tr. 179). (3) Email nội bộ thống nhất "implement the new model even before the MRG review is completed" (tr. 179). (4) OCC sau đó đánh giá các kế hoạch khắc phục là yêu cầu thiết yếu "should have been completed before the model was placed into use" (tr. 179). (5) Phía CIO yêu cầu "keep the pressure" lên bộ phận thẩm định để đẩy nhanh phê duyệt (trang: cần xác nhận, sau tr. 174). |
 | 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | … | … |
 | 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | … | … |
 | 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | … | … |
